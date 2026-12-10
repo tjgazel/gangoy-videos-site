@@ -2,17 +2,9 @@
 
 Site estático (HTML e CSS, sem JavaScript) com a página inicial, a política de privacidade e os termos de uso, em pt-BR e em inglês (`en/`). O arquivo `.nojekyll` faz o GitHub Pages publicar os arquivos como estão.
 
-## 1. Preencher o e-mail de contato (antes de publicar)
+## 1. E-mail de contato
 
-Falta um marcador: `{{EMAIL_CONTATO}}`, o e-mail de contato (ficará público). Ele aparece nas 6 páginas, no link `mailto:` e no texto.
-
-No PowerShell, na pasta do projeto (troque o valor):
-
-```powershell
-$email='SEU_EMAIL'; Get-ChildItem *.html, en\*.html | ForEach-Object { $t=[IO.File]::ReadAllText($_.FullName).Replace('{{EMAIL_CONTATO}}',$email); [IO.File]::WriteAllText($_.FullName,$t) }
-```
-
-Depois faça o commit da alteração.
+O e-mail de contato (público) aparece nas 6 páginas, no link `mailto:` e no texto. Para trocar, substitua-o em todos os arquivos `.html`.
 
 ## 2. Publicar no GitHub Pages
 
