@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade · Gangoy Vídeos</title>
+  <meta name="description" content="Como o app Gangoy Vídeos acessa, usa e armazena dados, incluindo dados do YouTube.">
+  <link rel="canonical" href="{{URL_SITE}}/privacidade.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="marca" href="index.html">Gangoy Vídeos</a>
+    <nav aria-label="Principal">
+      <a href="index.html">Início</a>
+      <a href="privacidade.html" aria-current="page">Privacidade</a>
+      <a href="termos.html">Termos</a>
+      <a href="en/privacy.html" hreflang="en" lang="en">English</a>
+    </nav>
+  </header>
+  <main>
+<h1>Política de Privacidade</h1>
+<p class="vigencia">Em vigor desde 10 de dezembro de 2026.</p>
+
+<h2>1. O que é o Gangoy Vídeos</h2>
+<p>O Gangoy Vídeos é um aplicativo desktop para Windows que roda no computador do próprio dono, para produzir e publicar vídeos nos canais do YouTube da marca Gangoy. Não há servidor da Gangoy: os dados ficam num banco de dados local no computador do usuário. A geração de texto, imagem, vídeo e voz usa modelos de IA locais.</p>
+
+<h2>2. Uso dos YouTube API Services</h2>
+<div class="destaque">
+<p>O Gangoy Vídeos usa os <strong>YouTube API Services</strong>. Ao usar o app, o usuário concorda com os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a> (https://www.youtube.com/t/terms). O tratamento de dados pelo Google é descrito na <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a> (https://policies.google.com/privacy).</p>
+</div>
+
+<h2>3. Dados públicos do YouTube (chave de API)</h2>
+<p>Com uma chave de API, o app lê metadados e estatísticas públicas de canais e vídeos, como nome, número de inscritos, visualizações, datas, títulos e miniaturas. A finalidade é pesquisar nichos e canais de referência. Esses dados ficam no banco local e podem ser apagados pelo usuário.</p>
+
+<h2>4. Dados da conta do usuário (OAuth)</h2>
+<p>Quando o usuário autoriza o acesso à própria conta do Google, o app solicita os seguintes escopos:</p>
+<ul>
+  <li><code>https://www.googleapis.com/auth/youtube.upload</code>: enviar vídeos para os canais do usuário.</li>
+  <li><code>https://www.googleapis.com/auth/youtube</code>: gerenciar playlists, miniaturas e agendamento de publicação nesses canais.</li>
+  <li><code>https://www.googleapis.com/auth/yt-analytics.readonly</code>: ler o YouTube Analytics desses canais para avaliar o desempenho.</li>
+</ul>
+<p>Os dados obtidos são usados somente para essas finalidades, nos canais do próprio usuário.</p>
+
+<h2>5. Armazenamento e segurança</h2>
+<p>O app armazena os dados no computador do usuário. Os tokens de acesso (OAuth) ficam cifrados com a proteção de dados do Windows e nunca são enviados a terceiros; são usados apenas para se comunicar com o Google.</p>
+
+<h2>6. Compartilhamento e Uso Limitado</h2>
+<ul>
+  <li>O app não vende, não compartilha e não transfere dados do usuário a terceiros. A comunicação com o Google e o YouTube, por meio das APIs, é a necessária para executar as ações que o usuário pede, como enviar um vídeo.</li>
+  <li>Dados do Google não são usados para publicidade.</li>
+  <li>O uso e a transferência, para qualquer outro app, das informações recebidas das APIs do Google pelo Gangoy Vídeos obedecem à <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</li>
+</ul>
+
+<h2>7. Espectadores e crianças</h2>
+<p>O app não coleta dados pessoais de espectadores dos vídeos. Nos canais marcados como “feito para crianças”, não há coleta de dados de crianças.</p>
+
+<h2>8. Retenção, exclusão e revogação do acesso</h2>
+<p>Os dados ficam no computador até que o usuário os apague ou revogue o acesso. O usuário pode:</p>
+<ul>
+  <li>revogar o acesso do app à conta do Google em <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a> (também acessível pelas configurações de segurança do Google, em <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>);</li>
+  <li>apagar os dados armazenados no próprio app.</li>
+</ul>
+<p>Revogar o acesso impede novos acessos à conta; para remover o que já está gravado no computador, apague os dados no app. Apagar dados no app não apaga nada no YouTube.</p>
+
+<h2>9. Este site</h2>
+<p>Este site não usa cookies, scripts nem rastreadores. Ele é hospedado no GitHub Pages, e o GitHub pode registrar dados técnicos de acesso, como o endereço IP, conforme a <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade do GitHub</a>.</p>
+
+<h2>10. Alterações e contato</h2>
+<p>Mudanças nesta política são publicadas nesta página, com nova data de vigência. Dúvidas ou reclamações sobre privacidade: <a href="mailto:{{EMAIL_CONTATO}}">{{EMAIL_CONTATO}}</a>.</p>
+  </main>
+  <footer>
+    <p>Gangoy Vídeos · Este site não usa cookies, scripts nem rastreadores.</p>
+  </footer>
+</body>
+</html>
