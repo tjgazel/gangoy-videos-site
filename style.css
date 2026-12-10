@@ -122,3 +122,9 @@ footer {
   color: var(--suave);
   line-height: 1;
 }
+
+.logo {
+  display: block;
+  border-radius: 16px;
+  margin-bottom: 1.25rem;
+}
