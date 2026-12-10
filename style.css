@@ -118,6 +118,7 @@ footer {
   font-size: 0.9rem;
 }
 
-.marca img {
-  border-radius: 6px;
+.marca span {
+  color: var(--suave);
+  line-height: 1;
 }
